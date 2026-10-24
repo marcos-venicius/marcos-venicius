@@ -55,4 +55,4 @@ _A passionate and skilled software engineer_.
 * [X. A dbml too so I can have intermediate SQL and convert to any format](https://github.com/marcos-venicius/x) ⏸️ Development paused for now
 
 > [!WARNING]
-> Vim is the best editor ever! 😉
+> ~Vim~ Helix is the best editor ever! 😉
