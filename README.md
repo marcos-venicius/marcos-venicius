@@ -5,8 +5,8 @@ _A passionate and skilled software engineer_.
 
 - Veja também meu app de leitura bíblica: https://eujali.com.br/sobre ✅️ Ready to use 🔥
 - Jogo de caça de pássaros 3D 100% offline https://github.com/marcos-venicius/birdkiller
-- Leia markdown com estilo em 5 temas diferentes e com funcionalidades essenciais como exportar, pesquisa, table of content, navegação, etc https://github.com/marcos-venicius/mark ✅️ Ready to use 🔥
-- Your books, on your own shelf. https://github.com/marcos-venicius/oikotheke ✅️ Ready to use 🔥
+- Leia markdown com estilo em 5 temas diferentes e com funcionalidades essenciais como exportar, pesquisa, table of content, navegação, etc [Mark](https://github.com/marcos-venicius/mark) ✅️ Ready to use 🔥
+- Your books, on your own shelf. [Oikotheke](https://github.com/marcos-venicius/oikotheke) ✅️ Ready to use 🔥
 
 ## Liked topics
 
@@ -22,6 +22,7 @@ _A passionate and skilled software engineer_.
 ### Projects you may like
 
 * [Read a Markdown file without opening an editor or a browser tab. mark <file> gives you a window with proper typography, highlighted code and live reload, pdf export, etc](https://github.com/marcos-venicius/mark) ✅️ Ready to use 🔥
+* [Tmux goto word plugin like in helix](https://github.com/marcos-venicius/tmux-goto-word) ✅️ Ready to use 🔥
 * **[MCA - A dynamic expression-oriented toy scripting language](https://github.com/marcos-venicius/MCA)** ✅️ Ready to use 🔥
   - **That's the project I'm putting my efforts today and I'm really enjoying the process**
   - started with raw C but migrated from scratch to GO so we automatically have some benefits (hashmaps, GO's GC, better error reporting, less (and cleaner) code, etc)
