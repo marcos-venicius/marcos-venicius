@@ -5,6 +5,7 @@ _A passionate and skilled software engineer_.
 
 - Veja também meu app de leitura bíblica: https://eujali.com.br/sobre ✅️ Ready to use 🔥
 - Jogo de caça de pássaros 3D 100% offline https://github.com/marcos-venicius/birdkiller
+- [CSView](https://marcos-venicius.github.io/csview/) A fast desktop viewer and editor for huge CSV files. Opens tens of millions of rows instantly, then filter, sort, find and edit with Google Sheets keys. One Rust binary for Linux and Windows. ✅️ Ready to use 🔥
 - Leia markdown com estilo em 5 temas diferentes e com funcionalidades essenciais como exportar, pesquisa, table of content, navegação, etc [Mark](https://github.com/marcos-venicius/mark) ✅️ Ready to use 🔥
 - Your books, on your own shelf. [Oikotheke](https://github.com/marcos-venicius/oikotheke) ✅️ Ready to use 🔥
 
@@ -21,6 +22,7 @@ _A passionate and skilled software engineer_.
 
 ### Projects you may like
 
+* [A fast desktop viewer and editor for huge CSV files. Opens tens of millions of rows instantly, then filter, sort, find and edit with Google Sheets keys. One Rust binary for Linux and Windows.](https://github.com/marcos-venicius/csview) 
 * [Read a Markdown file without opening an editor or a browser tab. mark <file> gives you a window with proper typography, highlighted code and live reload, pdf export, etc](https://github.com/marcos-venicius/mark) ✅️ Ready to use 🔥
 * [Tmux goto word plugin like in helix](https://github.com/marcos-venicius/tmux-goto-word) ✅️ Ready to use 🔥
 * **[MCA - A dynamic expression-oriented toy scripting language](https://github.com/marcos-venicius/MCA)** ✅️ Ready to use 🔥
