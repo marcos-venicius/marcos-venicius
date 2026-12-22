@@ -1,61 +1,109 @@
+<div align="center">
 
-<h2>Hi <img width="25" src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" />, I'm Marcos</h2>
+<h1>Hi <img width="30" src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" />, I'm Marcos</h1>
 
-_A passionate and skilled software engineer_.
+<p><em>A passionate software engineer who loves compilers, interpreters and everything low level.</em></p>
 
-- Veja também meu app de leitura bíblica: https://eujali.com.br/sobre ✅️ Ready to use 🔥
-- Jogo de caça de pássaros 3D 100% offline https://github.com/marcos-venicius/birdkiller
-- [CSView](https://marcos-venicius.github.io/csview/) A fast desktop viewer and editor for huge CSV files. Opens tens of millions of rows instantly, then filter, sort, find and edit with Google Sheets keys. One Rust binary for Linux and Windows. ✅️ Ready to use 🔥
-- Leia markdown com estilo em 5 temas diferentes e com funcionalidades essenciais como exportar, pesquisa, table of content, navegação, etc [Mark](https://github.com/marcos-venicius/mark) ✅️ Ready to use 🔥
-- Your books, on your own shelf. [Oikotheke](https://github.com/marcos-venicius/oikotheke) ✅️ Ready to use 🔥
+<a href="https://github.com/marcos-venicius/MCA"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=F75A5A&center=true&vCenter=true&width=520&lines=Building+my+own+scripting+language+(MCA);Compilers+%E2%80%A2+Interpreters+%E2%80%A2+Low+Level;Cyber+Security+%E2%80%A2+CTFs+%E2%80%A2+Reverse+Engineering" alt="Typing SVG" /></a>
 
-## Liked topics
+<br/>
 
-- Compilers 🔥 Love this topic
-- Interpreters 🔥 Love this topic
-- C, Assembly, GO, Rust, Nim, Python, ...
-- Low Level
-- Cyber Security
-- CTFs
-- Reverse Engineering
-- Languages (Native Portuguese, Advanced English, Basic French)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-654FF0?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Nim](https://img.shields.io/badge/Nim-FFE953?style=for-the-badge&logo=nim&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-### Projects you may like
+</div>
 
-* [A fast desktop viewer and editor for huge CSV files. Opens tens of millions of rows instantly, then filter, sort, find and edit with Google Sheets keys. One Rust binary for Linux and Windows.](https://github.com/marcos-venicius/csview) 
-* [Read a Markdown file without opening an editor or a browser tab. mark <file> gives you a window with proper typography, highlighted code and live reload, pdf export, etc](https://github.com/marcos-venicius/mark) ✅️ Ready to use 🔥
-* [Tmux goto word plugin like in helix](https://github.com/marcos-venicius/tmux-goto-word) ✅️ Ready to use 🔥
-* **[MCA - A dynamic expression-oriented toy scripting language](https://github.com/marcos-venicius/MCA)** ✅️ Ready to use 🔥
-  - **That's the project I'm putting my efforts today and I'm really enjoying the process**
-  - started with raw C but migrated from scratch to GO so we automatically have some benefits (hashmaps, GO's GC, better error reporting, less (and cleaner) code, etc)
-  - dynamically typed
-  - expression-oriented
-    - almost everything returns a value
-  - Functions, closures, anonymous functions, pass functions as reference
-  - data types: unit, int, float, string, bool, map, array, function
-  - A standard library with builtin functions for handle strings, math, I/O, date time, type checking, data converting, etc
-  - really simple to use, intuitive syntax
-  - loops like: `for-of`, `for-range` and `while` with examples
-  - An absurdly simple module system
-  - a ton of usage examples
-  - Already being used [here](https://github.com/marcos-venicius/aoc) 🔥
-  - Open-Source packages ✅️
-    - [Json Library (loads and dumps)](https://github.com/marcos-venicius/mca-json-parser) ✅️
-* [CLIBs (various libraries, including a statically typed search language) for C](https://github.com/marcos-venicius/clibs) 🔥 In development
-* [The JSON successor?](https://github.com/marcos-venicius/evalset) 🔥 In development
-* [SAS a x86_64 compiled language written in python](https://github.com/marcos-venicius/sas-language) ⏳ In progress
-* [A vim-based todo list tracking system](https://github.com/marcos-venicius/wodo) 🔥 In development
-* [Advent Of Code Solutions](https://github.com/marcos-venicius/aoc) ⏳ In progress
-* [My automation for dev env creation](https://github.com/marcos-venicius/config-manager) 🔥 In development
-* [LFI. A log filter that uses quang language](https://github.com/marcos-venicius/lfi) ✅️ Ready to use (limited for a single log format for now)
-* [Tmuxer. A custom tmux setup language to automate your panels](https://github.com/marcos-venicius/tmuxer) ✅️ Ready to use
-* [Query Language for C# (used in production environments)](https://github.com/marcos-venicius/quang-csharp) ✅️ Available at [NuGet](https://www.nuget.org/packages/Quang/2.0.0)
-* [Hacking Tools](https://github.com/marcos-venicius/hacking-tools) ✅️ One of my most used repos
-* [JSON parser for C](https://github.com/marcos-venicius/cson) ✅️ Ready to use (we don't have an api yet, but you can format and minify json)
-* [SMLF (Small Machine Learning Framework) only with python and math](https://github.com/marcos-venicius/smlf)
-* [Machine Learning Framework in C](https://github.com/marcos-venicius/ML-hello-world/)
-* [Command Shrink](https://github.com/marcos-venicius/command-shrink)
-* [X. A dbml too so I can have intermediate SQL and convert to any format](https://github.com/marcos-venicius/x) ⏸️ Development paused for now
+---
+
+## 🚀 Featured
+
+| Project | What it does |
+| --- | --- |
+| 📖 **[EuJáLi](https://eujali.com.br/sobre)** | My Bible reading app (pt-BR). ✅ Ready to use |
+| 📊 **[CSView](https://marcos-venicius.github.io/csview/)** | A fast desktop viewer and editor for huge CSV files. Opens tens of millions of rows instantly, then filter, sort, find and edit with Google Sheets keys. One Rust binary for Linux and Windows. ✅ Ready to use |
+| 📝 **[Mark](https://github.com/marcos-venicius/mark)** | Read a Markdown file without opening an editor or a browser tab. `mark <file>` gives you a window with proper typography, 5 themes, highlighted code, live reload, search, table of contents and PDF export. ✅ Ready to use |
+| 📚 **[Oikotheke](https://github.com/marcos-venicius/oikotheke)** | Your books, on your own shelf. ✅ Ready to use |
+| 🐦 **[BirdKiller](https://github.com/marcos-venicius/birdkiller)** | A 3D bird hunting game, 100% offline. |
+| 🖥️ **[tmux-goto-word](https://github.com/marcos-venicius/tmux-goto-word)** | A tmux plugin to jump to any word, like in Helix. ✅ Ready to use |
+
+---
+
+## 🔥 What I'm working on: [MCA](https://github.com/marcos-venicius/MCA)
+
+> **A dynamic, expression-oriented toy scripting language.** This is where I'm putting my effort today, and I'm really enjoying the process.
+
+It started in raw C, then I rewrote it from scratch in Go to get hash maps, a garbage collector, better error reporting and less (and cleaner) code for free.
+
+- 🧩 **Dynamically typed** and **expression-oriented**: almost everything returns a value
+- 🔁 Functions, closures, anonymous functions and functions passed as values
+- 📦 Data types: `unit`, `int`, `float`, `string`, `bool`, `map`, `array`, `function`
+- 🛠️ A standard library for strings, math, I/O, date and time, type checking, conversions and more
+- 🔄 Loops: `for-of`, `for-range` and `while`
+- 📁 An absurdly simple module system
+- ✨ A simple, intuitive syntax and a ton of usage examples
+- 🎄 Already used in my [Advent of Code solutions](https://github.com/marcos-venicius/aoc)
+- 🌐 Open-source packages: [JSON library (loads and dumps)](https://github.com/marcos-venicius/mca-json-parser) ✅
+
+---
+
+## 🗂️ More projects
+
+<details open>
+<summary><b>⚙️ Languages, compilers & parsers</b></summary>
+
+- **[SAS](https://github.com/marcos-venicius/sas-language)**: an x86_64 compiled language written in Python 🚧
+- **[Evalset](https://github.com/marcos-venicius/evalset)**: the JSON successor? 🚧
+- **[CSON](https://github.com/marcos-venicius/cson)**: a JSON parser for C (format and minify; no API yet) ✅
+- **[Quang for C#](https://github.com/marcos-venicius/quang-csharp)**: a query language used in production, available on [NuGet](https://www.nuget.org/packages/Quang/2.0.0) ✅
+- **[CLIBs](https://github.com/marcos-venicius/clibs)**: various C libraries, including a statically typed search language 🚧
+- **[X](https://github.com/marcos-venicius/x)**: a DBML tool, so I can write intermediate SQL and convert it to any format ⏸️
+
+</details>
+
+<details open>
+<summary><b>🧰 Tools & automation</b></summary>
+
+- **[Hacking Tools](https://github.com/marcos-venicius/hacking-tools)**: one of my most used repos ✅
+- **[LFI](https://github.com/marcos-venicius/lfi)**: a log filter powered by the Quang language (one log format for now) ✅
+- **[Tmuxer](https://github.com/marcos-venicius/tmuxer)**: a custom language to automate your tmux panes ✅
+- **[Wodo](https://github.com/marcos-venicius/wodo)**: a Vim-based to-do tracking system 🚧
+- **[Config Manager](https://github.com/marcos-venicius/config-manager)**: my automation for setting up a dev environment 🚧
+- **[Command Shrink](https://github.com/marcos-venicius/command-shrink)**
+
+</details>
+
+<details open>
+<summary><b>🧠 Machine learning from scratch</b></summary>
+
+- **[SMLF](https://github.com/marcos-venicius/smlf)**: a Small Machine Learning Framework, only Python and math
+- **[ML in C](https://github.com/marcos-venicius/ML-hello-world/)**: a machine learning framework in C
+
+</details>
+
+<sub>✅ Ready to use &nbsp;·&nbsp; 🚧 In development &nbsp;·&nbsp; ⏸️ Paused</sub>
+
+---
+
+## 💜 Things I love
+
+| | |
+| --- | --- |
+| 🛠️ **Compilers & interpreters** | My favourite topics |
+| 🔩 **Low level** | C, Assembly, Go, Rust, Nim, Python, ... |
+| 🔐 **Security** | Cyber security, CTFs, reverse engineering |
+| 🌍 **Languages** | 🇧🇷 Portuguese (native) · 🇺🇸 English (advanced) · 🇫🇷 French (basic) |
 
 > [!WARNING]
-> ~Vim~ Helix is the best editor ever! 😉
+> ~~Vim~~ Helix is the best editor ever! 😉
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=marcos-venicius&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcos-venicius&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
