@@ -27,6 +27,7 @@
 | 📖 **[EuJáLi](https://eujali.com.br/sobre)** | My Bible reading app (pt-BR). ✅ Ready to use |
 | 📊 **[CSView](https://marcos-venicius.github.io/csview/)** | A fast desktop viewer and editor for huge CSV files. Opens tens of millions of rows instantly, then filter, sort, find and edit with Google Sheets keys. One Rust binary for Linux and Windows. ✅ Ready to use |
 | 📝 **[Mark](https://github.com/marcos-venicius/mark)** | Read a Markdown file without opening an editor or a browser tab. `mark <file>` gives you a window with proper typography, 5 themes, highlighted code, live reload, search, table of contents and PDF export. ✅ Ready to use |
+| 🗒️ **[Notebook](https://marcos-venicius.github.io/notebook/)** | A minimalist desktop app for notes in Markdown, always shown formatted as you type. Plain `.md` files in your own folder, tables you write in, private notes and optional Helix keys. One Rust binary for Linux, no account, no network. ✅ Ready to use |
 | 📚 **[Oikotheke](https://github.com/marcos-venicius/oikotheke)** | Your books, on your own shelf. ✅ Ready to use |
 | 🐦 **[BirdKiller](https://github.com/marcos-venicius/birdkiller)** | A 3D bird hunting game, 100% offline. |
 | 🖥️ **[tmux-goto-word](https://github.com/marcos-venicius/tmux-goto-word)** | A tmux plugin to jump to any word, like in Helix. ✅ Ready to use |
@@ -107,3 +108,4 @@ It started in raw C, then I rewrote it from scratch in Go to get hash maps, a ga
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcos-venicius&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
